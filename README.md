@@ -16,7 +16,7 @@ O fluxo descrito em desafios acadêmicos envolve:
 
 ## Resultados
 - Resultado Esperado:
-<img width="426" height="211" alt="image" src="https://github.com/user-attachments/assets/f44916ac-2378-4d77-9d5a-18cdd3135a8d" />
+<img width="426" height="211" alt="image" src="https://github.com/user-attachments/assets/53fa89ad-d6bc-45cd-9e1e-6a5ba4a26f0a" />
 
 - Em laboratórios antigos ou páginas estáticas sem mitigação, o fluxo demonstrava como formulários falsos expõem credenciais em texto claro.
 - Em cenários atuais, o resultado esperado em testes defensivos é o bloqueio pelo navegador, falha na reprodução fiel do fluxo de autenticação e registro do evento em logs/alertas.
