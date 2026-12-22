@@ -14,7 +14,10 @@ O fluxo descrito em desafios acadêmicos envolve:
 - Seleção de vetores de engenharia social e coleta de credenciais no `setoolkit` (*Social-Engineering Attacks* -> *Web Site Attack Vectors* -> *Credential Harvester Attack Method* -> *Site Cloner*).
 - Na prática atual, plataformas modernas aplicam proteções (como TLS/HSTS, tokens e scripts de defesa), fazendo com que clonagens diretas antigas frequentemente falhem ou percam eficácia.
 
-## Resultados (texto alternativo)
+## Resultados
+- Resultado Esperado:
+<img width="426" height="211" alt="image" src="https://github.com/user-attachments/assets/f44916ac-2378-4d77-9d5a-18cdd3135a8d" />
+
 - Em laboratórios antigos ou páginas estáticas sem mitigação, o fluxo demonstrava como formulários falsos expõem credenciais em texto claro.
 - Em cenários atuais, o resultado esperado em testes defensivos é o bloqueio pelo navegador, falha na reprodução fiel do fluxo de autenticação e registro do evento em logs/alertas.
 
